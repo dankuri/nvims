@@ -112,8 +112,6 @@ vim.keymap.set("n", "<leader>Y", [["+Y]], { desc = "copy in sys clipboard" })
 vim.keymap.set({ "n", "v" }, "<leader>y", [["+y]], { desc = "copy in sys clipboard" })
 vim.keymap.set({ "n", "v" }, "<leader>D", [["_d]], { desc = "delete without copying" })
 
-vim.keymap.set("n", "Q", "<nop>")
-
 vim.keymap.set("n", "<leader>u", vim.cmd.Undotree, { desc = "Undotree" })
 
 vim.keymap.set("n", "<localleader>s", [[:%s/\<<C-r><C-w>\>/<C-r><C-w>/gI<Left><Left><Left>]], { desc = "substitute word" })
